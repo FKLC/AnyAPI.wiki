@@ -1,5 +1,3 @@
-# Getting started
-
 ## Making requests
 Due that class is not using any hard coded method you can call all methods but you have to follow some rules.
 * You have to put double underscores (`__`) instead of slashes (`/`)
